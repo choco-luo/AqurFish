@@ -1,0 +1,41 @@
+announce-result: true
+
+# 獎勵池已拆分：
+# - rewards/mythic-items.yml
+# - rewards/mythic-mobs.yml
+
+bite-speed:
+  enabled: true
+  # 來餌主等待秒數（基準值）
+  base-seconds: 8.0
+  # 上下浮動秒數，實際範圍 = base-seconds ± variance-seconds
+  variance-seconds: 1.0
+  # 魚開始靠近後到真正咬鉤的秒數
+  lure-seconds: 1.0
+  # 咬鉤階段的浮動秒數
+  lure-variance-seconds: 0.25
+  # 關閉後可避免 Luck of the Sea/Lure 對等待時間干擾
+  apply-lure-enchantment: false
+  # 關閉後可避免天氣與天空狀態造成速度變化
+  rain-influenced: false
+  sky-influenced: false
+
+reel-animation:
+  # 開啟後，物品/生物會從浮標位置飛向玩家，保留「釣上來」的拋物感
+  enabled: true
+  # 出現位置微調（相對浮標）
+  spawn-y-offset: 0.15
+  # 飛行目標高度（相對玩家腳下）
+  target-y-offset: 1.05
+  # 速度上限，避免飛太快
+  max-velocity: 2.4
+
+  # 物品拋物參數
+  item-horizontal-speed: 0.65
+  item-vertical-boost: 0.42
+  # 物品幾 tick 後可撿取，太小會瞬間進背包
+  item-pickup-delay-ticks: 4
+
+  # 生物拋物參數
+  mob-horizontal-speed: 0.58
+  mob-vertical-boost: 0.35

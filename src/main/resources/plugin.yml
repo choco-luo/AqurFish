@@ -1,0 +1,6 @@
+name: AqurFish
+version: ${version}
+main: com.aqur.aqurfish.AqurFishPlugin
+api-version: "1.21"
+depend: [MythicMobs]
+description: Replace vanilla fishing catches with configured MythicMobs items or mobs.

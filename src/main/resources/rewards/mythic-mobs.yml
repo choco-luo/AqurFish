@@ -1,0 +1,4 @@
+mobs:
+  - id: ExampleFishMob
+    amount: 1
+    weight: 20

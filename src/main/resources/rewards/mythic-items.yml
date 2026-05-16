@@ -1,0 +1,4 @@
+items:
+  - id: ExampleFishItem
+    amount: 1
+    weight: 80
